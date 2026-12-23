@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project("cpprunner")
+add_library(cpprunner SHARED native-lib.cpp user_code.cpp)
+find_library(log-lib log)
+target_link_libraries(cpprunner ${log-lib})
